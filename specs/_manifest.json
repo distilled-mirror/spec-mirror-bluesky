@@ -1,0 +1,1762 @@
+[
+  {
+    "path": "app/bsky/actor/contentVisibilityDeclaration.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/actor/defs.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/actor/getPreferences.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/actor/getProfile.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/actor/getProfiles.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/actor/getSuggestions.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/actor/link.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/actor/profile.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/actor/putPreferences.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/actor/searchActors.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/actor/searchActorsTypeahead.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/actor/status.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/ageassurance/begin.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/ageassurance/defs.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/ageassurance/getConfig.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/ageassurance/getState.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/authCreatePosts.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/authDeleteContent.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/authFullApp.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/authManageFeedDeclarations.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/authManageLabelerService.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/authManageModeration.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/authManageNotifications.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/authManageProfile.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/authViewAll.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/bookmark/createBookmark.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/bookmark/defs.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/bookmark/deleteBookmark.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/bookmark/getBookmarks.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/contact/defs.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/contact/dismissMatch.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/contact/getMatches.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/contact/getSyncStatus.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/contact/importContacts.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/contact/removeData.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/contact/sendNotification.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/contact/startPhoneVerification.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/contact/verifyPhone.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/draft/createDraft.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/draft/defs.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/draft/deleteDraft.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/draft/getDrafts.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/draft/updateDraft.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/embed/defs.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/embed/external.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/embed/gallery.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/embed/getEmbedExternalView.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/embed/images.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/embed/record.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/embed/recordWithMedia.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/embed/video.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/feed/defs.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/feed/describeFeedGenerator.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/feed/generator.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/feed/getActorFeeds.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/feed/getActorLikes.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/feed/getAuthorFeed.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/feed/getFeed.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/feed/getFeedGenerator.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/feed/getFeedGenerators.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/feed/getFeedSkeleton.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/feed/getLikes.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/feed/getListFeed.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/feed/getPostThread.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/feed/getPostVersions.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/feed/getPosts.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/feed/getQuotes.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/feed/getRepostedBy.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/feed/getSuggestedFeeds.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/feed/getTimeline.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/feed/like.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/feed/post.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/feed/postgate.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/feed/repost.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/feed/searchPosts.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/feed/searchPostsV2.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/feed/sendInteractions.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/feed/threadgate.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/block.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/defs.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/follow.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/getActorStarterPacks.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/getBlocks.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/getFollowers.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/getFollows.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/getKnownFollowers.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/getList.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/getListBlocks.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/getListMutes.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/getLists.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/getListsWithMembership.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/getMutes.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/getRelationships.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/getStarterPack.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/getStarterPacks.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/getStarterPacksWithMembership.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/getSuggestedFollowsByActor.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/list.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/listblock.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/listitem.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/muteActor.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/muteActorList.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/muteThread.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/referencelistoptout.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/searchStarterPacks.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/searchStarterPacksV2.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/starterpack.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/unmuteActor.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/unmuteActorList.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/unmuteThread.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/graph/verification.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/labeler/defs.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/labeler/getServices.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/labeler/service.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/notification/declaration.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/notification/defs.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/notification/getGroupedNotifications.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/notification/getPreferences.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/notification/getUnreadCount.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/notification/listActivitySubscriptions.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/notification/listNotifications.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/notification/putActivitySubscription.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/notification/putPreferences.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/notification/putPreferencesV2.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/notification/registerPush.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/notification/unregisterPush.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/notification/updateSeen.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/richtext/facet.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/defs.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getAgeAssuranceState.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getAtmosphereActivityRecommendations.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getAtmosphereApps.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getAtmosphereExploreArticleRecommendations.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getAtmosphereExploreGalleryRecommendations.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getAtmosphereExploreTab.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getAtmosphereRecommendedActivity.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getAtmosphereRecordView.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getAtmosphereRecordViews.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getAtmosphereTimeline.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getAtmosphereTimelineV2.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getConfig.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getOnboardingSuggestedStarterPacks.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getOnboardingSuggestedStarterPacksSkeleton.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getOnboardingSuggestedUsersSkeleton.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getPopularFeedGenerators.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getPostThreadOtherV2.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getPostThreadV2.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getSuggestedFeeds.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getSuggestedFeedsSkeleton.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getSuggestedOnboardingUsers.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getSuggestedStarterPacks.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getSuggestedStarterPacksSkeleton.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getSuggestedUsers.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getSuggestedUsersForDiscover.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getSuggestedUsersForDiscoverSkeleton.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getSuggestedUsersForExplore.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getSuggestedUsersForExploreSkeleton.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getSuggestedUsersForSeeMore.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getSuggestedUsersForSeeMoreSkeleton.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getSuggestedUsersSkeleton.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getSuggestionsSkeleton.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getTaggedSuggestions.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getTrendingTopics.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getTrends.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getTrendsSkeleton.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/initAgeAssurance.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/searchActorsSkeleton.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/searchPostsSkeleton.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/searchStarterPacksSkeleton.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/video/abortUpload.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/video/defs.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/video/finishUpload.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/video/getJobStatus.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/video/getUploadLimits.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/video/getUploadStatus.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/video/startUpload.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/video/uploadPart.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/video/uploadVideo.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/actor/declaration.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/actor/defs.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/actor/deleteAccount.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/actor/exportAccountData.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/actor/getStatus.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/authFullChatClient.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/convo/acceptConvo.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/convo/addReaction.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/convo/defs.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/convo/deleteMessageForSelf.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/convo/getConvo.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/convo/getConvoAvailability.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/convo/getConvoForMembers.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/convo/getConvoMembers.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/convo/getLog.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/convo/getMessages.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/convo/getUnreadCounts.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/convo/leaveConvo.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/convo/listConvoRequests.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/convo/listConvos.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/convo/lockConvo.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/convo/muteConvo.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/convo/removeReaction.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/convo/sendMessage.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/convo/sendMessageBatch.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/convo/unlockConvo.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/convo/unmuteConvo.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/convo/updateAllRead.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/convo/updateRead.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/embed/joinLink.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/group/addMembers.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/group/approveJoinRequest.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/group/createGroup.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/group/createJoinLink.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/group/defs.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/group/disableJoinLink.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/group/editGroup.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/group/editJoinLink.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/group/enableJoinLink.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/group/getJoinLinkPreviews.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/group/listJoinRequests.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/group/listMutualGroups.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/group/rejectJoinRequest.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/group/removeMembers.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/group/requestJoin.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/group/updateJoinRequestsRead.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/group/withdrawJoinRequest.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/moderation/defs.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/moderation/getActorMetadata.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/moderation/getConvo.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/moderation/getConvoMembers.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/moderation/getConvos.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/moderation/getMessageContext.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/moderation/subscribeModEvents.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/moderation/updateActorAccess.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/notification/defs.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/notification/getPreferences.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "chat/bsky/notification/putPreferences.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "com/atproto/admin/defs.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/admin/deleteAccount.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/admin/disableAccountInvites.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/admin/disableInviteCodes.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/admin/enableAccountInvites.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/admin/getAccountInfo.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/admin/getAccountInfos.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/admin/getInviteCodes.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/admin/getSubjectStatus.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/admin/searchAccounts.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/admin/sendEmail.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/admin/updateAccountEmail.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/admin/updateAccountHandle.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/admin/updateAccountPassword.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/admin/updateAccountSigningKey.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/admin/updateSubjectStatus.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/identity/defs.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/identity/getRecommendedDidCredentials.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/identity/refreshIdentity.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/identity/requestPlcOperationSignature.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/identity/resolveDid.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/identity/resolveHandle.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/identity/resolveIdentity.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/identity/signPlcOperation.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/identity/submitPlcOperation.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/identity/updateHandle.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/label/defs.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/label/queryLabels.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/label/record.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/label/subscribeLabels.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/lexicon/resolveLexicon.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/lexicon/schema.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/moderation/createReport.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/moderation/defs.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/repo/applyWrites.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/repo/createRecord.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/repo/defs.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/repo/deleteRecord.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/repo/describeRepo.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/repo/getRecord.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/repo/importRepo.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/repo/listMissingBlobs.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/repo/listRecords.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/repo/putRecord.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/repo/strongRef.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/repo/uploadBlob.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/server/activateAccount.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/server/checkAccountStatus.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/server/confirmEmail.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/server/createAccount.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/server/createAppPassword.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/server/createInviteCode.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/server/createInviteCodes.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/server/createSession.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/server/deactivateAccount.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/server/defs.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/server/deleteAccount.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/server/deleteSession.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/server/describeServer.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/server/getAccountInviteCodes.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/server/getServiceAuth.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/server/getSession.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/server/listAppPasswords.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/server/refreshSession.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/server/requestAccountDelete.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/server/requestEmailConfirmation.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/server/requestEmailUpdate.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/server/requestPasswordReset.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/server/reserveKemKey.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/server/reserveSigningKey.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/server/resetPassword.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/server/revokeAppPassword.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/server/updateEmail.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/sync/defs.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/sync/getBlob.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/sync/getBlocks.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/sync/getCheckout.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/sync/getHead.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/sync/getHostStatus.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/sync/getLatestCommit.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/sync/getRecord.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/sync/getRepo.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/sync/getRepoStatus.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/sync/listBlobs.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/sync/listHosts.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/sync/listRepos.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/sync/listReposByCollection.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/sync/notifyOfUpdate.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/sync/requestCrawl.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/sync/subscribeRepos.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/temp/addReservedHandle.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/temp/checkHandleAvailability.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/temp/checkSignupQueue.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/temp/dereferenceScope.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/temp/fetchLabels.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/temp/requestPhoneVerification.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/temp/revokeAccountCredentials.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "network/bsky/jetstream/getBlock.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "network/bsky/jetstream/getImportStatus.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "network/bsky/jetstream/getSegment.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "network/bsky/jetstream/getZstdDictionary.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "network/bsky/jetstream/importTimestamps.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "network/bsky/jetstream/listSegments.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "network/bsky/jetstream/planSnapshot.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "network/bsky/jetstream/subscribeEvents.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "tools/ozone/communication/createTemplate.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/communication/defs.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/communication/deleteTemplate.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/communication/listTemplates.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/communication/updateTemplate.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/hosting/getAccountHistory.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/inbox/ackPushNotifications.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/inbox/appealActionedSubject.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/inbox/claimPushNotifications.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/inbox/defs.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/inbox/getAccountStatus.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/inbox/getActionedSubject.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/inbox/getNotificationPreferences.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/inbox/getPushPreference.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/inbox/getReport.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/inbox/getUnreadCount.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/inbox/listActionedSubjects.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/inbox/listNotifications.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/inbox/listReports.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/inbox/putNotificationPreferences.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/inbox/updateSeen.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/moderation/cancelScheduledActions.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/moderation/defs.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/moderation/emitEvent.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/moderation/emitEvents.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/moderation/getAccountPreferences.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/moderation/getAccountTimeline.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/moderation/getEvent.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/moderation/getRecord.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/moderation/getRecords.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/moderation/getRepo.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/moderation/getReporterStats.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/moderation/getRepos.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/moderation/getSubjects.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/moderation/listScheduledActions.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/moderation/queryEvents.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/moderation/queryStatuses.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/moderation/scheduleAction.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/moderation/searchRepos.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/queue/assignModerator.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/queue/createQueue.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/queue/defs.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/queue/deleteQueue.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/queue/getAssignments.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/queue/listQueues.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/queue/routeReports.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/queue/unassignModerator.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/queue/updateQueue.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/report/assignModerator.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/report/closeReports.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/report/createActivity.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/report/defs.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/report/getAssignments.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/report/getHistoricalStats.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/report/getLatestReport.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/report/getLiveStats.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/report/getReport.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/report/getStatGroupDetails.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/report/listActivities.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/report/queryActivities.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/report/queryModeratorActivity.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/report/queryReports.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/report/reassignQueue.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/report/refreshStats.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/report/unassignModerator.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/safelink/addRule.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/safelink/defs.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/safelink/queryEvents.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/safelink/queryRules.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/safelink/removeRule.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/safelink/syncSource.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/safelink/updateRule.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/server/getCapabilities.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/server/getConfig.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/set/addValues.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/set/defs.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/set/deleteSet.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/set/deleteValues.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/set/getValues.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/set/querySets.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/set/upsertSet.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/setting/defs.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/setting/listOptions.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/setting/removeOptions.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/setting/upsertOption.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/signature/defs.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/signature/findCorrelation.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/signature/findRelatedAccounts.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/signature/searchAccounts.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/team/addMember.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/team/defs.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/team/deleteMember.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/team/listMembers.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/team/listOnlineMembers.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/team/updateMember.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/verification/defs.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/verification/grantVerifications.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/verification/listVerifications.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "tools/ozone/verification/revokeVerifications.json",
+    "source": "bluesky-social/atproto@main"
+  }
+]
