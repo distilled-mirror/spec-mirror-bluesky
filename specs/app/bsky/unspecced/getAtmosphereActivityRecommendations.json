@@ -55,6 +55,10 @@
         "uri": {
           "type": "string",
           "format": "at-uri"
+        },
+        "feedContext": {
+          "type": "string",
+          "maxLength": 2000
         }
       }
     }

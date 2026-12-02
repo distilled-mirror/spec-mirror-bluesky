@@ -1072,11 +1072,47 @@
     "source": "bluesky-social/atproto@main"
   },
   {
+    "path": "com/atproto/managedspace/checkAccess.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/managedspace/policy.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/memberspace/defs.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/memberspace/listMembers.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/memberspace/member.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/memberspace/policy.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/memberspace/putMembers.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/memberspace/removeMembers.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
     "path": "com/atproto/moderation/createReport.json",
     "source": "bluesky-social/atproto@main"
   },
   {
     "path": "com/atproto/moderation/defs.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/personalspace/policy.json",
     "source": "bluesky-social/atproto@main"
   },
   {
@@ -1233,6 +1269,126 @@
   },
   {
     "path": "com/atproto/server/updateEmail.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/space/applyWrites.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/space/authorizeSpaceSync.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/space/clearRecords.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/space/confirmRegistration.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/space/createRecord.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/space/createSpace.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/space/defs.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/space/deleteRecord.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/space/deleteSpace.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/space/exportSpaceMeta.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/space/getBlob.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/space/getDelegationToken.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/space/getLatestCommit.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/space/getRecord.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/space/getRepo.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/space/getSpace.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/space/importRepo.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/space/importSpaceMeta.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/space/listBlobs.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/space/listRecords.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/space/listRepoOps.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/space/listSpaces.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/space/listWriters.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/space/notifyCredentialsRevoked.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/space/notifyRepoUpdate.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/space/notifySpaceUpdate.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/space/policy.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/space/putRecord.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/space/removeWriter.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
+    "path": "com/atproto/space/updateSpace.json",
     "source": "bluesky-social/atproto@main"
   },
   {
