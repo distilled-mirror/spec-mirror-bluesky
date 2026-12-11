@@ -552,10 +552,6 @@
     "source": "bluesky-social/bsky@main"
   },
   {
-    "path": "app/bsky/unspecced/getAtmosphereTimeline.json",
-    "source": "bluesky-social/bsky@main"
-  },
-  {
     "path": "app/bsky/unspecced/getAtmosphereTimelineV2.json",
     "source": "bluesky-social/bsky@main"
   },
