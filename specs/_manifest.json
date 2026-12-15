@@ -304,6 +304,10 @@
     "source": "bluesky-social/bsky@main"
   },
   {
+    "path": "app/bsky/feed/searchTopics.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
     "path": "app/bsky/feed/sendInteractions.json",
     "source": "bluesky-social/bsky@main"
   },
