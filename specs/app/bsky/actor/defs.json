@@ -29,6 +29,10 @@
           "type": "string",
           "format": "uri"
         },
+        "banner": {
+          "type": "string",
+          "format": "uri"
+        },
         "associated": {
           "type": "ref",
           "ref": "#profileAssociated"
@@ -91,6 +95,10 @@
           "maxLength": 2560
         },
         "avatar": {
+          "type": "string",
+          "format": "uri"
+        },
+        "banner": {
           "type": "string",
           "format": "uri"
         },

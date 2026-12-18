@@ -540,7 +540,15 @@
     "source": "bluesky-social/bsky@main"
   },
   {
+    "path": "app/bsky/unspecced/getAtmosphereExplorePublicationRecommendations.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
     "path": "app/bsky/unspecced/getAtmosphereExploreTab.json",
+    "source": "bluesky-social/bsky@main"
+  },
+  {
+    "path": "app/bsky/unspecced/getAtmosphereRecommendations.json",
     "source": "bluesky-social/bsky@main"
   },
   {
