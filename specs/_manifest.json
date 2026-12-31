@@ -1724,6 +1724,10 @@
     "source": "bluesky-social/atproto@main"
   },
   {
+    "path": "tools/ozone/report/closeReport.json",
+    "source": "bluesky-social/atproto@main"
+  },
+  {
     "path": "tools/ozone/report/closeReports.json",
     "source": "bluesky-social/atproto@main"
   },
